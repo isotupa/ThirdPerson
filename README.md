@@ -6,9 +6,9 @@ This was my final year project (Trabajo Fin de Grado) at the Universidad Polité
 
 The name comes from how it feels to use it: the drone watches you from a few metres away, like a third‑person camera in a video game, and you direct it with gestures.
 
-![Demo](docs/demo.gif)
+<video src="docs/demo.mp4" controls muted width="640"></video>
 
-*Simulation mode running through the full gesture set on a laptop webcam.*
+*Flying the Tello through the gesture set. If the player above doesn't load, [watch the clip here](docs/demo.mp4).*
 
 ## What it does
 
